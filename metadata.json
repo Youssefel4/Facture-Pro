@@ -1,0 +1,5 @@
+{
+  "name": "Facture Pro - Invoice Generator",
+  "description": "A modern, multilingual, and responsive web application for generating and managing professional invoices (factures). Supports English, French, and Arabic with PDF export functionality, designed for freelancers and small businesses.",
+  "requestFramePermissions": []
+}
